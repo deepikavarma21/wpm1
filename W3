@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>deepika's resume</title> Resume</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f0f0f0;
+        padding: 20px;
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+      }
+      .resume {
+        background-color: #fff;
+        max-width: 900px;
+        width: 100%;
+        margin: auto;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+      }
+      h1,
+      h2,
+      h3 {
+        text-align: center;
+        text-transform: uppercase;
+        color: #333;
+      }
+      .section {
+        margin-bottom: 30px;
+      }
+      .personal-details {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+      }
+      .personal-details-info {
+        flex: 1;
+      }
+      .personal-details-info p {
+        margin: 8px 0;
+        font-weight: bold;
+      }
+      .personal-photo img {
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 3px solid #555;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 15px;
+      }
+      table,
+      th,
+      td {
+        border: 1px solid #333;
+      }
+      th,
+      td {
+        padding: 10px;
+        text-align: center;
+        text-transform: uppercase;
+      }
+      th {
+        background-color: #888888;
+        color: white;
+      }
+      .achievements p {
+        margin: 8px 0;
+        font-weight: bold;
+      }
+      .submit-button {
+        background-color: #4caf50;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        cursor: pointer;
+        border-radius: 5px;
+        display: block;
+        margin: 20px auto;
+      }
+      .submit-button:hover {
+        background-color: #45a049;
+      }
+      .rating label {
+        display: inline-block;
+        margin-right: 10px;
+        font-size: 18px;
+      }
+      #thank-you {
+        display: none;
+        text-align: center;
+        padding: 20px;
+        background-color: white;
+        border-radius: 10px;
+        box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+      }
+      .go-back-button {
+        background-color: #007bff;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        cursor: pointer;
+        border-radius: 5px;
+        margin-top: 20px;
+      }
+      .go-back-button:hover {
+        background-color: #0056b3;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="resume">
+      <h1>Resume</h1>
+      <div class="section personal-details">
+        <div class="personal-details-info">
+          <h2>Personal Details</h2>
+          <p>Name: nadimpalli deepika</p>
+          <p>Phone: 9784562091</p>
+          <p>Email: vdeepika@gmail.com</p>
+        </div>
+        <div class="personal-photo">
+          <img
+            src="https://freesvg.org/img/FacelessWoman.png"
+            alt="Profile Photo"
+          />
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Education Details</h2>
+        <table>
+          <tr>
+            <th>S.No</th>
+            <th>Board</th>
+            <th>Level of Education</th>
+            <th>School/College</th>
+            <th>Passed Year</th>
+          </tr>
+          <tr>
+            <td>1</td>
+            <td>CBSE</td>
+            <td>10th</td>
+            <td>brilliant school</td>
+            <td>2021</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>CBSE</td>
+            <td>12th</td>
+            <td>narayana junior college</td>
+            <td>2023</td>
+          </tr>
+        </table>
+      </div>
+
+      
+          </a>
+        </p>
+        <p>
+          2. Infosys Springboard - JavaScript
+          <a
+            href="https://infyspringboard.onwingspan.com/public-assets/infosysheadstart/cert/lex_18109698366332810000_shared/1-5e9e8ef2-f099-4ba6-80b1-8e93c328460e.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            [Certificate]
+          </a>
+        </p>
+        <p>
+          3. Infosys Springboard - CSS3 Certificate
+          <a
+            href="https://infyspringboard.onwingspan.com/public-assets/infosysheadstart/cert/lex_15281000932633230000_shared/1-494806ff-c6d3-4835-9bb5-57ab95dfcde8.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            [Certificate]
+          </a>
+        </p>
+      </div>
+
+      <!-- Rating Checkboxes Moved to the End -->
+      <div class="section rating">
+        <h2>Rating</h2>
+        <form id="rating-form">
+          <label> <input type="checkbox" name="rating" value="1" /> 1 </label
+          ><br /><br />
+          <label> <input type="checkbox" name="rating" value="2" /> 2 </label
+          ><br /><br />
+          <label> <input type="checkbox" name="rating" value="3" /> 3 </label
+          ><br /><br />
+          <label> <input type="checkbox" name="rating" value="4" /> 4 </label
+          ><br /><br />
+          <label> <input type="checkbox" name="rating" value="5" /> 5 </label
+          ><br /><br />
+
+          <button type="submit" class="submit-button">Submit</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Thank You Page -->
+    <div id="thank-you">
+      <h1>Your response has been submitted successfully!</h1>
+      <p>Thank you for your feedback. 😊</p>
+      <button class="go-back-button" onclick="goBack()">Go Back</button>
+    </div>
+
+    <script>
+      // Hide the resume and show the thank you page upon form submission
+      document
+        .getElementById("rating-form")
+        .addEventListener("submit", function (event) {
+          event.preventDefault(); // Prevent form submission
+          document.querySelector(".resume").style.display = "none"; // Hide the resume
+          document.getElementById("thank-you").style.display = "block"; // Show the thank you message
+        });
+
+      // Function to go back to the main page (resume)
+      function goBack() {
+        document.querySelector(".resume").style.display = "block"; // Show the resume again
+        document.getElementById("thank-you").style.display = "none"; // Hide the thank you message
+      }
+    </script>
+  </body>
+</html>
